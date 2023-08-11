@@ -8,3 +8,5 @@ https://github.com/databricks/spark-training document from databricks
 
 https://github.com/LearningJournal/Spark-Programming-In-Python  Spark-Programming-In-Python  
 
+https://github.com/gettyimages/docker-spark. spark docker 
+
