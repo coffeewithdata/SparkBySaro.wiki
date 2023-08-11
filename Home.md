@@ -5,3 +5,6 @@ https://github.com/JerryLead/SparkInternals/tree/master  is great resource for s
 
 https://github.com/databricks/spark-training document from databricks 
 
+
+https://github.com/LearningJournal/Spark-Programming-In-Python  Spark-Programming-In-Python  
+
