@@ -10,3 +10,5 @@ https://github.com/LearningJournal/Spark-Programming-In-Python  Spark-Programmin
 
 https://github.com/gettyimages/docker-spark. spark docker 
 
+https://github.com/deanwampler/spark-scala-tutorial  spark scala 
+
