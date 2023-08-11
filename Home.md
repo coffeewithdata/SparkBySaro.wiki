@@ -1,7 +1,9 @@
 Welcome to the SparkBySaro wiki!
 
 
-https://github.com/jaceklaskowski/spark-workshop. spark workshop
+https://github.com/jaceklaskowski/spark-workshop. spark workshop [Link](https://github.com/PacktPublishing/Frank-Kanes-Taming-Big-Data-with-Apache-Spark-and-Python)
+
+Frank Kane's Taming Big Data with Apache Spark and Python 
 
 https://github.com/JerryLead/SparkInternals/tree/master  is great resource for spark internal
 
