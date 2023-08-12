@@ -18,4 +18,5 @@ https://github.com/deanwampler/spark-scala-tutorial  spark scala
 
 https://github.com/nadimbahadoor/learn-spark. learn spark
 
+https://github.com/jaceklaskowski.  well documented info about  spark, spark sql, databrciks, internal of spark 
 
